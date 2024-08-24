@@ -3,6 +3,7 @@ Several wrappers and interfaces exist to use pandoc in other programming languag
 Language	| Type	| Name and link	| Maintainer  
 ---	| ---	| ---	| ---  
 C	| wrapper	| [libpandoc](http://github.com/ShabbyX/libpandoc/tree/master)	| Shahbaz Youssefi  
+Crystal | wrapper       | [pandocr](https://campinecomputing.eu/pandocr) | Huub de Beer   
 Electron	| GUI	| [PandocElectron](https://niebert.github.io/PanDocElectron/) ([Github](https://github.com/niebert/PanDocElectron))	| Engelbert Niehaus
 Elixir	| interface	| [Panpipe](https://github.com/marcelotto/panpipe)	| Marcel Otto  
 Groovy	| interface	| [groovy-pandoc](https://github.com/dfrommi/groovy-pandoc)	| Dennis Frommknecht  
