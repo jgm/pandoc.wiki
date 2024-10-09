@@ -14,6 +14,7 @@ These extend the capabilities of pandoc:
 ## Learning Pandoc ##
 
 - General:
+  - [[Pandoc Tricks]]
   - [[Documentation and Tutorials]]
   - [[Tabular overview: Pandoc's supported Markdown dialects and extensions enabled by default]]
   - [[Hacking Pandoc]]
