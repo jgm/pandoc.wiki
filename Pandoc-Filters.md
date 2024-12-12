@@ -149,6 +149,8 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
 - [pandoc-latex-tip](https://github.com/chdemko/pandoc-latex-tip), for
   decorating specific `span`, `code`, `div` and `codeblock` elements
   by icons taken from popular icon collections.
+- [pandoc-latex-absolute-image](https://github.com/chdemko/pandoc-latex-absolute-image), for
+  adding images at absolute position on each pages.
 - [pandoc-latex-admonition](https://github.com/chdemko/pandoc-latex-admonition),
   for decorating specific `div` and `codeblock` elments by admonitions
 - [pandoc-latex-barcode](https://github.com/daamien/pandoc-latex-barcode):
