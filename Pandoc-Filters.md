@@ -1,7 +1,7 @@
 - [Writing Filters](#writing-filters)
 - [Written Filters](#written-filters)
   - [Document (DOCX/ODT) related](#document-docxodt-related)
-  - [Images related](#images-related)
+  - [Figure/Image related](#figureimage-related)
   - [Numbering related](#numbering-related)
   - [Math related](#math-related)
   - [LaTeX related](#latex-related)
@@ -66,8 +66,9 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
 - [pandoc-odt-filters](https://github.com/jzeneto/pandoc-odt-filters): filters that improve ODT output --- creates sequences in image and table captions (for automatic list-of-figures and list-of-tables), corrects links to images and tables, corrects bibliography style, custom styles to headers and spans, better list styles and real smallcaps. Some of the filters are configurable.
 - [commentary](https://github.com/hdb/commentary/blob/master/commentary/commentary_filter.py): a Pandoc filter and command line tool that preserves native-style comments + metadata between Markdown/docx conversions.
 
-### Images related
+### Figure/Image related
 
+- [pandoc-subfigs](https://github.com/rnwst/pandoc-subfigs), a Lua filter for creating subfigures in pandoc's markdown.
 - [pandoc-svg](https://gist.github.com/jeromerobert/3996eca3acd12e4c3d40),
   a pandoc filter to convert svg files to pdf by Jerome Robert.
 - [diagrams-pandoc](http://hackage.haskell.org/package/diagrams-pandoc)
@@ -138,6 +139,7 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
 
 ### LaTeX related
 
+- [pandoc-subfigs](https://github.com/rnwst/pandoc-subfigs), a Lua filter for adding subfigures in pandoc's markdown.
 - [Using markdown inside raw latex
   commands](https://gist.github.com/mpickering/f1718fcdc4c56273ed52)
 - [pandoc-latex-environment](https://github.com/chdemko/pandoc-latex-environment),
