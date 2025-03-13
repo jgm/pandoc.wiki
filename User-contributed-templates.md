@@ -1,5 +1,6 @@
 # General
 
+- https://pandoc-templates.org: a website showcasing popular pandoc templates with previews, filtering and sorting options
 - [A simple latex.template with comments](https://gist.github.com/1017790) (MichaelT)
 - [LaTeX template that removes "Figure #" automatic labels from caption](https://gist.github.com/1366514) (rwst quoting jgm)
 - [Customizing the appearance of pandoc tables with booktabs](https://gist.github.com/jlduran/7786752) (requires 1.12.2)
