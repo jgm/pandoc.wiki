@@ -254,6 +254,7 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
   the older [pandoc-quotes](https://github.com/odkr/pandoc-quotes)
   replace non-typographic, quotation marks with typographic ones for
   languages other than US English.
+- [pandoc-glfm](https://github.com/chdemko/pandoc-glfm) A pandoc filter for some Gitlab Flavored Markdown features 
 
 ### Typesetting related
 
