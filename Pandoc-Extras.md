@@ -59,6 +59,7 @@ the opened file as input.
 - [Pandoc online](https://foliovision.com/seo-tools/pandoc-online)
 - [Pandoc as a service](https://github.com/mrded/pandoc-as-a-service "GitHub source files for running service locally, by Dmitry Demenchuk. Original online service no longer available"): Serving on localhost. (See also: [WaybackMachine](https://web.archive.org/web/20150919182811/http://pandoc-as-a-service.com/ "Archived copy of the original online service by Dmitry Demenchuk"))
 - [Markup.rocks](http://markup.rocks) runs a version of pandoc compiled to javascript via ghcjs. Conversion takes place client-side, in the browser, and a live preview of the result is available.
+- [Klavis AI](https://www.klavis.ai/mcp-servers) has created and hosted Pandoc as a MCP server. You can give it a try there.
 
 # Workflow
 - [Pandocomatic](https://heerdebeer.org/Software/markdown/pandocomatic/), allows you to configure flexible and inheritable YAML templates specified in the document metadata that controls all Pandoc settings, filters, metadata *and* pre/post-processing. Applied to a directory, pandocomatic can act as a static site generator.
