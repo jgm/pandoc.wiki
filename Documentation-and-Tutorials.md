@@ -15,6 +15,7 @@ The best reference for Pandoc is the official [readme](http://johnmacfarlane.net
 - Maxwell, John. ‘[On Pandoc](http://tkbr.ccsp.sfu.ca:5001/Slides/On%20Pandoc)’. Presented at the eBound Canada Digital Production Workshop Vancouver, Vancouver, BC, 26 February 2014.
 - Ovadia, Steven. ‘Markdown for Librarians and Academics’. *Behavioral & Social Sciences Librarian* 33, no. 2 (2014): 120–24. doi:[10.1080/01639269.2014.904696](http://dx.doi.org/10.1080/01639269.2014.904696).
 - [Testing CSL Style Files](https://github.com/KurtPfeifle/pandoc-csl-testing) with Pandoc. (CSLs are for automatic bibliography/citation creation and formatting). GitHub repository with shell script, example Markdown file and Howto text.
+- West, R. N.  [Write in Markdown, Deliver as DOCX: How to Automate Corporate Word Documents with Pandoc](https://rnwest.engineer/auto-generate-docx-with-pandoc/).
 
 ## Non-English documentation
 
