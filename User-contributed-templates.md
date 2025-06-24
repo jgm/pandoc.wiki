@@ -36,7 +36,7 @@
 - [Advanced R Programming](https://github.com/hadley/adv-r/), combining pandoc with Jekyll and knitr
 - [Simple project template for html, pdf and epub pandoc ebooks](https://github.com/wikiti/pandoc-book-template)
 - [Customizing pandoc for GitHub style markdown](https://learnbyexample.github.io/tutorial/ebook-generation/customizing-pandoc/) (PDF/EPUB)
-- [Docx Shun manuscript template](https://github.com/rkingett/writertools/blob/main/NovelReference.docx)
+- [Docx Shun manuscript template](https://github.com/rkingett/writertools/blob/main/Pandoc%20templates/reference.docx)
 
 # HTML
 
