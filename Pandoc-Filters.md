@@ -119,7 +119,7 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
   for converting some definition lists to theorem-like (amsthm)
   Environments and some references to cref tags in LaTeX.
 - [text-crossrefs](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/text-crossrefs):
-  cross-references by page or note number in ConTeXt, LaTeX, DOCX and ODT.
+  cross-references by page or note number in ConTeXt, LaTeX, DOCX, ODT, and Typst.
   With ConTeXt and LaTeX output, it can be interfaced with smart cross-referencing packages
   such as [zref](https://ctan.org/pkg/zref) or [crossrefenum](https://ctan.org/pkg/crossrefenum).
 
@@ -272,7 +272,7 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
 - [first-line-indent](https://github.com/dialoa/first-line-indent)
   provides smart first-line indents in HTML and LaTeX/PDF output.
 - [marginal notes](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/margin-notes)
-  for LaTeX, ConTeXt and, to some extent,
+  for LaTeX, ConTeXt, Typst, and, to some extent,
   DOCX (using tooltips instead of marginal notes) and ODT (using annotations).
 - [conclusions](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/conclusions)
   automates the highlighting of conclusions in ConTeXt, LaTeX or DOCX
