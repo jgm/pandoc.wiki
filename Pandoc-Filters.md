@@ -118,7 +118,7 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
   [definitionlist-filter.lua](https://gist.github.com/rriemann/2dfa7f4b1147d7f3fad506cf6f863cd7),
   for converting some definition lists to theorem-like (amsthm)
   Environments and some references to cref tags in LaTeX.
-- [text-crossrefs](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/text-crossrefs):
+- [text-crossrefs](https://gitlab.gutenberg-asso.fr/bdumont/pandoc-lua-filters/-/tree/master/text-crossrefs):
   cross-references by page or note number in ConTeXt, LaTeX, DOCX, ODT, and Typst.
   With ConTeXt and LaTeX output, it can be interfaced with smart cross-referencing packages
   such as [zref](https://ctan.org/pkg/zref) or [crossrefenum](https://ctan.org/pkg/crossrefenum).
@@ -259,10 +259,10 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
   replace non-typographic, quotation marks with typographic ones for
   languages other than US English.
 - [pandoc-glfm](https://github.com/chdemko/pandoc-glfm) A pandoc filter for some Gitlab Flavored Markdown features.
-- [centuries](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/centuries):
+- [centuries](https://gitlab.gutenberg-asso.fr/bdumont/pandoc-lua-filters/-/tree/master/centuries):
   automated formatting of centuries (e.g. converts `[20]{.cty]` to `20th century`).
   Several eras can be used concurrently in the same document.
-- [inner-parens-to-brackets](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/inner-parens-to-brackets)
+- [inner-parens-to-brackets](https://gitlab.gutenberg-asso.fr/bdumont/pandoc-lua-filters/-/tree/master/inner-parens-to-brackets)
   converts nested parentheses to brackets.
 
 ### Typesetting related
@@ -271,13 +271,13 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
   provides multiple columns support in HTML and LaTeX/PDF output.
 - [first-line-indent](https://github.com/dialoa/first-line-indent)
   provides smart first-line indents in HTML and LaTeX/PDF output.
-- [marginal notes](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/margin-notes)
+- [marginal notes](https://gitlab.gutenberg-asso.fr/bdumont/pandoc-lua-filters/-/tree/master/margin-notes)
   for LaTeX, ConTeXt, Typst, and, to some extent,
   DOCX (using tooltips instead of marginal notes) and ODT (using annotations).
-- [conclusions](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/conclusions)
+- [conclusions](https://gitlab.gutenberg-asso.fr/bdumont/pandoc-lua-filters/-/tree/master/conclusions)
   automates the highlighting of conclusions in ConTeXt, LaTeX or DOCX
   (depending on the sectioning level, they are introduced by a header or a blank space).
-- [composite-paragraphs](https://bastien-dumont.onmypc.net/git/bdumont/pandoc-lua-filters/src/branch/master/composite-paragraphs)
+- [composite-paragraphs](https://gitlab.gutenberg-asso.fr/bdumont/pandoc-lua-filters/-/tree/master/composite-paragraphs)
   prevents indentation in paragraphs containing a quotation block or a figure.
 
 ### Running Code related
