@@ -213,7 +213,7 @@ See [[Pandoc wrappers and interfaces]]
 
 ## Filters
 
-See [[Pandoc Filters]]
+See [[Pandoc Filters]] and [[Custom Readers and Writers]]
 
 ## Templates: Illustrative Pandoc Templates
 
