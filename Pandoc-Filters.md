@@ -74,7 +74,7 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
 - [diagrams-pandoc](http://hackage.haskell.org/package/diagrams-pandoc)
   for inserting images expressed in the Haskell
   [diagrams](http://projects.haskell.org/diagrams/) DSL.
-- [mermaid-pandoc](https://github.com/raghur/mermaid-filter) for
+- [mermaid-filter](https://github.com/raghur/mermaid-filter) for
   inserting images expressed in
   [mermaid](http://knsv.github.io/mermaid/) syntax
 - [r-pandoc](https://github.com/cdupont/r-pandoc) for inserting plots
@@ -86,6 +86,7 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
   blocks in documents, using a variety of toolkits (e.g. Matplotlib, MATLAB, gnuplot, ggplot2, etc.). Easy 
   integration with Haskell libraries (e.g. Hakyll)
 - [pandoc-figure](https://github.com/chdemko/pandoc-figure) to transform specific div to complex pandoc>=3.0 figures
+- [gazu](https://github.com/olibrauma/gazu) — a modern, fast Mermaid filter written in Rust. Single binary, no Chromium needed.
 
 ### Numbering related
 
