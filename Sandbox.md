@@ -1,3 +1,7 @@
+> [TIP]
+> A tip.
+
+
 [[https://example.org]]
 
 [[title|https://example.org]]
