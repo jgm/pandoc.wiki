@@ -65,6 +65,7 @@ See [github.com/pandoc/lua-filters](https://github.com/pandoc/lua-filters) and [
   [prependAll](https://github.com/iandol/dotpandoc/blob/master/filters/prependAll).
 - [pandoc-odt-filters](https://github.com/jzeneto/pandoc-odt-filters): filters that improve ODT output --- creates sequences in image and table captions (for automatic list-of-figures and list-of-tables), corrects links to images and tables, corrects bibliography style, custom styles to headers and spans, better list styles and real smallcaps. Some of the filters are configurable.
 - [commentary](https://github.com/hdb/commentary/blob/master/commentary/commentary_filter.py): a Pandoc filter and command line tool that preserves native-style comments + metadata between Markdown/docx conversions.
+- [md2nativedocx](https://github.com/nicolasbridelance/md2nativedocx): a Lua filter (also a CLI and a VS Code extension) that turns Mermaid code blocks into editable native shapes in DOCX output (DrawingML shapes with attached connectors, or SmartArt) and into draw shapes in ODT, instead of images.
 
 ### Figure/Image related
 
