@@ -21,6 +21,7 @@ These extend the capabilities of pandoc:
 - Examples:
   - [[Creating impress.js slide shows with pandoc]]
   - [[How to add a "Table of Contents" title in the HTML template]]
+  - [[Convert a JavaScript-rendered page to Markdown and Word with Pandoc and Moli]]
 - Compiling pandoc:
   - [[Installing the development version of pandoc]]
 - Other:
